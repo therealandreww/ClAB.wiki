@@ -18,5 +18,6 @@ echo "Testing make"
 make --help
 echo "Testing git"
 git --help
-echo "If no errors have occured, all dependacies for building were successfully installed and added to PATH." | lolcat
+echo "If no errors have occured, all dependencies for building were successfully installed and added to PATH." | lolcat
 ```
+If you scroll up and see no errors, all dependencies 
