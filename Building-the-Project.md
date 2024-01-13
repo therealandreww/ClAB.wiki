@@ -3,7 +3,7 @@ If you are willing to build the application yourself, you require the following:
 - lolcat (lolcat)
 - fortune (fortune)
 - GNU Make (make)
-- Git (git)
+- Git (git)       
 If you have [Homebrew](https://brew.sh) installed, you may Copy&Paste the following into a terminal.
 ```
 brew install lolcat
